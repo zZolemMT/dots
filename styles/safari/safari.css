@@ -1,0 +1,37 @@
+* {
+  /* Use the exact hyphenated font name that individual TTFs register in WebKit */
+  font-family: "Iosevka-Term", "Iosevka Term", monospace !important;
+  border-radius: 0px !important;
+  
+  /* Lock down structural dimensions */
+  font-stretch: normal !important;
+  font-synthesis: none !important;
+  -webkit-font-smoothing: antialiased !important;
+}
+
+/* Ensure common rounded elements stay sharp */
+button, input, textarea, select, img, card, div, a, span {
+  border-radius: 0px !important;
+}
+
+/* Base body dark background */
+html, body {
+  background-color: #191919 !important;
+  color: #b8b8b8 !important;
+}
+
+/* Force custom sharp scrollbars */
+::-webkit-scrollbar {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: #191919 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #3d3d3d !important;
+  border-radius: 0px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #5e5e5e !important;
+}

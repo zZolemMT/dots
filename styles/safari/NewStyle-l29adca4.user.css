@@ -1,0 +1,37 @@
+/* Force Iosevka Term, zero border-radius, and dark colors globally */
+* {
+  font-family: "Iosevka Term", "Iosevka", monospace !important;
+  border-radius: 0px !important;
+}
+
+/* Ensure common rounded elements stay sharp */
+button, input, textarea, select, img, card, div, a, span {
+  border-radius: 0px !important;
+}
+
+/* Base body dark background */
+html, body {
+  background-color: #191919 !important;
+  color: #b8b8b8 !important;
+}
+
+/* Force custom sharp scrollbars */
+::-webkit-scrollbar {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: #191919 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #3d3d3d !important;
+  border-radius: 0px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #5e5e5e !important;
+}
+/* ==UserStyle==
+@name        NewStyle-l29adca4
+@description This is your new file, start writing code
+@match       <all_urls>
+==/UserStyle== */

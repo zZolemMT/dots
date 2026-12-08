@@ -1,0 +1,10 @@
+/* Noctalia startpage colors - Zenwritten Monochrome */
+:root {
+  --color-bg: #191919;
+  --color-fg: #b8b8b8;
+  --color-primary: #e8e8e8;
+  --color-secondary: #858585;
+  --color-tertiary: #717171;
+  --color-link-visited: #5e5e5e;
+  --cat-filter: none;
+}
