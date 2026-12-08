@@ -1,0 +1,25 @@
+[mgr]
+border_style = { fg = "#3d3d3d" }
+hovered      = { fg = "#e8e8e8", bg = "#262626", bold = true }
+selected     = { fg = "#b8b8b8", bg = "#3d3d3d" }
+
+[status]
+mode_normal = { fg = "#191919", bg = "#b8b8b8", bold = true }
+
+[filetype]
+rules = [
+  { url = "*/", fg = "#b8b8b8", bold = true },
+  { url = "*", fg = "#858585" }
+]
+
+[icon]
+# Modern Yazi syntax for overriding icon colors
+# rules = [
+#   { name = "*/", fg = "#b8b8b8" },
+#   { name = "*",  fg = "#858585" }
+# ]
+
+prepend_dirs = [
+  { name = "*/", text= "", fg = "#b8b8b8" },
+  { name = "*", text= "", fg = "#858585" },
+]
